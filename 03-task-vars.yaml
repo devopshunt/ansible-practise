@@ -10,4 +10,4 @@
     vars: 
       COURSE: "DevSecops with AIOPS"
     debug:
-      msg: "Hi, learning {{ COURSE }}, duration is {{ DURATION }}, will start at {{ December }}"
+      msg: "Hi, learning {{ COURSE }}, duration is {{ DURATION }}, will start at {{ Start }}"
