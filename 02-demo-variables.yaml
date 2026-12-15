@@ -1,4 +1,4 @@
-- name: demo on variables
+- name: demo on play level variables
   hosts: localhost
   connection: local #wee target localhost it wont ask username n passwd ###
   vars: 
@@ -6,5 +6,6 @@
      DURATION: "150Hrs"
      Start: "December"
   tasks:
-  - dubug: 
+  - name: print information
+    debug:
       msg: "Hi, learning {{COURSE}}, duration is {{DURATION}}, will start at {{December}} "
