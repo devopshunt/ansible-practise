@@ -1,0 +1,9 @@
+- name: demo on vars files
+  hosts: frontend
+  connection: local
+  vars_files:
+  - course.yaml
+  tasks: 
+  - name: print variables information
+    debug:
+      msg: "Hi, learning {{ COURSE }}, duration is {{ DURATION }}, will start at {{ Start }}"
