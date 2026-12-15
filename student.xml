@@ -1,0 +1,22 @@
+#### This is an sample xml file creation reference ###
+<Students>
+   <Student>
+       <FirstName>: Vamsikrishna</FirstName>
+       <LastName>:C</LastName>
+       <DOB>:1985-08-06</DOB>
+       <mobile>:8121912012</mobile>
+       <!--<Address>Gandhi Nagar,Hyd</Address> -->
+       <Addresses>
+            <PermAddresses>
+                <Street>101</Street>
+                <Addresses> Gandhi Nagar</Addresses>
+                <City>Hyderabad</City>
+            </PermAddresses>
+            <CurrentAddresses>
+                 <Street>102</Street>
+                 <Addresses>Krishna Nagar</Addresses>
+                 <City>Champapet</City>
+            </CurrentAddresses>
+        </Addresses>
+   </Student>
+</Students>

@@ -1,0 +1,15 @@
+- name: Ping the server
+  hosts: shell server ##Target of the server
+  become: yes
+  tasks:  ## Tasks ====module ===collection
+  - name: install package on server
+    ansible.builtin.package:
+      name: nginx
+      state: present
+
+  - name: start nginx
+    service:
+       name: nginx
+       state: started
+       enabled: yes    
+

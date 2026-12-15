@@ -1,0 +1,10 @@
+- name: demo on variables
+  hosts: localhost
+  connection: local #wee target localhost it wont ask username n passwd ###
+  vars: 
+     COURSE: "Devops"
+     DURATION: "150Hrs"
+     Start: "December"
+  tasks:
+  - dubug: 
+      msg: "Hi, learning {{COURSE}}, duration is {{DURATION}}, will start at {{December}} "
