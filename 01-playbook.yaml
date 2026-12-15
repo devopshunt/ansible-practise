@@ -2,7 +2,7 @@
   hosts: frontend ##Target of the server
   become: yes
   tasks:  ## Tasks ====module ===collection
-  - name: install package on server
+  - name: install nginx
     ansible.builtin.package:
       name: nginx
       state: present
