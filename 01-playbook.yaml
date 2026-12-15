@@ -1,5 +1,5 @@
 - name: Ping the server
-  hosts: shell server ##Target of the server
+  hosts: frontend ##Target of the server
   become: yes
   tasks:  ## Tasks ====module ===collection
   - name: install package on server
