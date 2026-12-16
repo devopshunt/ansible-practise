@@ -17,7 +17,7 @@
       - name: print information
         debug:
           msg: |
-              name: {{ course }}
+              COURSE : {{ course }}
               duration: {{ duration_in_hrs }}
               is_it_live: {{ is_live_sessions }}
               topics: {{ topics }}
