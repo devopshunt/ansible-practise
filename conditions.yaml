@@ -1,0 +1,10 @@
+- name: check number of live sessions
+  hosts: frontend
+  connection: local
+  vars:
+    live_session: 6
+  tasks:
+  - name: is ansible more than 5 sessions
+    debug: 
+      msg: "Yes, Ansible took more than 5 sessions"
+    when: live_sessions > 5  
