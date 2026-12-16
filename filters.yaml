@@ -7,6 +7,7 @@
       name: ansible
       project: roboshop
       environment: dev
+    full_name: Vamsi Krishna  
     tagslist: [
         {
             "key": "name",
@@ -37,4 +38,8 @@
 
   - name: convert list to map
     debug:
-      msg: "{{ tagslist | items2dict }}"             
+      msg: "{{ tagslist | items2dict }}" 
+
+  - name: convert lowercase to uppercase
+    debug:
+      msg: "{{ full_name | uppercase }}"                
