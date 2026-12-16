@@ -1,0 +1,14 @@
+- name: install selected packages and remove some
+  hosts: frontend
+  become: yes
+  tasks:
+  - name: install packages
+    package: 
+       name: "{{ item }}"
+       state: present
+    loop:
+    - { name: "nginx", state: "present" }
+    - { name: "httpd", state: "absent" }
+    - { name: "git", state: "present" }
+    - { name: "zip", state: "present" }
+    - { name: "mysql", state: "absent" }
