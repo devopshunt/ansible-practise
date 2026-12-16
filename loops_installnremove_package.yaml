@@ -4,8 +4,8 @@
   tasks:
   - name: install packages
     package: 
-       name: "{{ item }}"
-       state: present
+       name: "{{ item.name }}"
+       state: "{{ item.sate }}"
     loop:
     - { name: "nginx", state: "present" }
     - { name: "httpd", state: "absent" }
