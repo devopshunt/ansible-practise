@@ -6,8 +6,8 @@
     package: 
        name: "{{ item }}"
        state: present
-  loop:
-  - nginx
-  - http
-  - git
-  - mysql     
+    loop:
+    - nginx
+    - http
+    - git
+    - mysql     
