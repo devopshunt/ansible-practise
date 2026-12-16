@@ -46,4 +46,4 @@
 
   - name: convert uppercase to lowercase
     debug:
-      msg: "{{ full_name | lowercase }}"                   
+      msg: "{{ full_name | lower }}"                   
