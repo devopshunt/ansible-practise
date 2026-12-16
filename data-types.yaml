@@ -15,7 +15,7 @@
        trainer: "Vamsikrishna "
   tasks:
     - name: print information
-        debug:
+      debug:
           msg: |
               name : {{ course }}
               duration: {{ duration_in_hrs }}
