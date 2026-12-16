@@ -13,7 +13,7 @@
      more_details: #map
        months: "5"
        trainer: "Vamsikrishna "
-     tasks:
+  tasks:
      - name: print information
        debug:
         msg: |
