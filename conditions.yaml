@@ -2,7 +2,7 @@
   hosts: frontend
   connection: local
   vars:
-    live_session: 6
+    live_sessions: 6
   tasks:
   - name: is ansible more than 5 sessions
     debug: 
