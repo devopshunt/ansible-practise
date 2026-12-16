@@ -10,4 +10,4 @@
 
   - name: set default value
     debug: 
-      msg: "Hi {{ GREETINGS | default (Good Morning) }}"       
+      msg: "Hi {{ GREETINGS | default ('Good Morning') }}"       
