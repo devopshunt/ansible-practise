@@ -1,0 +1,13 @@
+- name: install multiple packages
+  hosts: frontend
+  become: yes
+  tasks:
+  - name: install packages
+    package: 
+       name: "{{ item }}"
+       state: present
+  loop:
+  - nginx
+  - http
+  - git
+  - mysql     
