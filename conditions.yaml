@@ -1,6 +1,6 @@
 - name: check number of live sessions
   hosts: frontend
-  connection: local
+  #connection: local
   vars:
     live_sessions: 6
   tasks:

@@ -1,0 +1,9 @@
+- name: "Vamsikrishna"
+  dob: 1985-08-06
+  mobile: 8121912012
+  addresses: 
+  - type: Perm
+    street: krishna nagar
+    apartment: ananda nilayam
+    city: "Hyd"   
+
